@@ -25,6 +25,7 @@ alias rdf='cd /home/randomguy/random-dotfiles/fastfetch/.config/fastfetch'
 alias rdk='cd /home/randomguy/random-dotfiles/kitty/.config/kitty'
 alias rdr='cd /home/randomguy/random-dotfiles/rofi/.config/rofi'
 alias rdw='cd /home/randomguy/random-dotfiles/waybar/.config/waybar'
+alias rdq='cd /home/randomguy/random-dotfiles/quickshell/.config/quickshell'
 alias rdb='cd /home/randomguy/random-dotfiles/bash'
 
 # Command
