@@ -2,7 +2,7 @@
   /* Make sure everything is well aligned */
   all: unset;
 
-  font-family: "GeistMonoNerdFontPropo";
+  font-family: "FiraCode Nerd Font Propo";
   color: #eceff4;
   font-size: 13px;
 
@@ -47,12 +47,12 @@ window#waybar {
 
 #workspaces button.active label {
   color: #2e3440;
-  font-family: "Geist"
+  font-family: "Lato"
 }
 
 #clock {
   background: transparent;
-  font-family: "Ghost";
+  font-family: "Lato";
   font-size: 13.5px;
 }
 
