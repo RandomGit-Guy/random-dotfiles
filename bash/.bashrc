@@ -6,6 +6,10 @@
 [[ $- != *i* ]] && return
 
 # Exports
+export EDITOR=nvim
+export SUDO_EDITOR=nvim
+export VISUAL=nvim
+
 export QT_QPA_PLATFORMTHEME=qt6ct
 
 # Start-Commands
@@ -17,6 +21,13 @@ clear
 # Shortcuts
 alias ls='ls --color=auto'
 alias grep='grep --color=auto'
+
+alias rn='cd /home/randomguy/Projects/random-notes/'
+alias rnr='cd /home/randomguy/Projects/random-notes/1_rough/'
+alias rns='cd /home/randomguy/Projects/random-notes/2_source/'
+alias rnm='cd /home/randomguy/Projects/random-notes/3_main/'
+alias rnt='cd /home/randomguy/Projects/random-notes/4_templates/'
+alias rna='cd /home/randomguy/Projects/random-notes/5_assets/'
 
 alias rd='cd /home/randomguy/random-dotfiles'
 alias rdn='cd /home/randomguy/random-dotfiles/nvim/.config/nvim'
@@ -31,3 +42,6 @@ alias rdb='cd /home/randomguy/random-dotfiles/bash'
 # Command
 eval "$(starship init bash)"
 PS1='[\u@\h \W]\$ '
+
+# Created by `pipx` on 2026-11-15 10:55:25
+export PATH="$PATH:/home/randomguy/.local/bin"

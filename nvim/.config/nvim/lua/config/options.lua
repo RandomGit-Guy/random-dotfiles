@@ -7,6 +7,7 @@ vim.opt.softtabstop = 2
 vim.opt.shiftwidth = 2
 
 vim.opt.cursorline = true
+vim.opt.scrolloff = 100
 
 vim.opt.wrap = true
 vim.opt.linebreak = true

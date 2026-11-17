@@ -39,7 +39,7 @@ return {
         "lua_ls",
         "clangd",
         "cssls",
-        "qmlls",
+        -- "qmlls",
       },
     },
     config = function (_, opts)
