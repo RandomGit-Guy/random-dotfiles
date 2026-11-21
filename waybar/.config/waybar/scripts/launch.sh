@@ -5,5 +5,5 @@ pkill waybar
 pkill swaync 
 
 qs &
-waybar &
+# waybar &
 swaync &

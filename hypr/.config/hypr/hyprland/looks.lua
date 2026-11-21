@@ -2,13 +2,13 @@
 
 hl.config({
   general = {
-    gaps_in  = 7,
-    gaps_out = 13,
+    gaps_in = 5,
+    gaps_out = 10,
 
-    border_size = 3,
+    border_size = 2,
 
     col = {
-      active_border   = "#88c0d0",
+      active_border = "#4c566a",
       inactive_border = "#4c566a",
     },
 
@@ -17,24 +17,39 @@ hl.config({
   },
 
   decoration = {
-    rounding       = 10,
+    rounding = 8,
     rounding_power = 2,
 
-    active_opacity   = 1,
-    inactive_opacity = 1,
+    active_opacity = 1,
+    inactive_opacity = 0.90,
+
+    dim_inactive = true,
+    dim_strength = 0.20,
+    dim_special = 0.0,
 
     shadow = {
-      enabled      = false;
-      range        = 3,
-      render_power = 4,
-      color        = "#000000",
+      enabled = true;
+      range = 30,
+      render_power = 3,
+      scale = 1.0,
+      offset = "0 8",
+      color = "rgba(0,0,0,0.35)",
+      color_inactive = "rgba(0,0,0,0.20)",
     },
 
     blur = {
-      enabled   = false,
-      size      = 10,
-      passes    = 3,
-      vibrancy  = 0.1696,
+      enabled = true,
+      ignore_opacity = true,
+      special = false,
+      popups = true,
+      popups_ignorealpha = 0.0,
+      size = 8,
+      passes = 3,
+      vibrancy = 0.1696,
+      vibrancy_darkness = 0.0,
+      noise = 0.0117,
+      contrast = 0.8916,
+      brightness = 0.8172,
     },
   },
 })

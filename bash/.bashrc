@@ -21,6 +21,7 @@ clear
 # Shortcuts
 alias ls='ls --color=auto'
 alias grep='grep --color=auto'
+alias mkv-mp4='/home/randomguy/Projects/mkv-mp4/launch.sh'
 
 alias rn='cd /home/randomguy/Projects/random-notes/'
 alias rnr='cd /home/randomguy/Projects/random-notes/1_rough/'
@@ -30,6 +31,7 @@ alias rnt='cd /home/randomguy/Projects/random-notes/4_templates/'
 alias rna='cd /home/randomguy/Projects/random-notes/5_assets/'
 
 alias rd='cd /home/randomguy/random-dotfiles'
+alias rda='cd /home/randomguy/random-dotfiles/assets'
 alias rdn='cd /home/randomguy/random-dotfiles/nvim/.config/nvim'
 alias rdh='cd /home/randomguy/random-dotfiles/hypr/.config/hypr'
 alias rdf='cd /home/randomguy/random-dotfiles/fastfetch/.config/fastfetch'

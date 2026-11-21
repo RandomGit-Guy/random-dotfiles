@@ -1,6 +1,7 @@
 vim.g.mapleader = " "
 
 -- Terminal
+vim.keymap.set("n", "<leader>to", function() vim.cmd("term") end, { desc = "Normal Mode" })
 vim.keymap.set("t", "<leader>tn", [[<C-\><C-n>]], { desc = "Normal Mode" })
 
 -- Oil

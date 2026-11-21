@@ -4,7 +4,7 @@
 local terminal = "kitty"
 local dmenu = "rofi -show drun"
 local browser = "librewolf"
-local fileManager = "nautilus"
+local fileManager = "kitty -e yazi"
 
 -- Keys
 local mod = "SUPER"
