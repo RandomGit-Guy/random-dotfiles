@@ -13,7 +13,7 @@ Scope {
 
   PanelWindow {
     anchors { top: true; left: true; right: true; }
-    margins { top: 6; left: 6; right: 6; }
+    margins { top: 5; left: 5; right: 5; }
 
     implicitHeight: bar.implicitHeight
     color: "transparent"

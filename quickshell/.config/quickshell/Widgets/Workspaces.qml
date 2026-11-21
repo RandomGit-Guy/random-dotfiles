@@ -14,9 +14,9 @@ Row {
       property var workspace: Hyprland.workspaces.values.find(w => w.id === index + 1)
       property bool isActive: Hyprland.focusedWorkspace?.id === index + 1
 
-      width: isActive ? 24 : 9
-      height: 9
-      radius: height / 2
+      width: isActive ? 25 : 10
+      height: 10
+      radius: 10
 
       color: isActive
       ? "#88c0d0"
