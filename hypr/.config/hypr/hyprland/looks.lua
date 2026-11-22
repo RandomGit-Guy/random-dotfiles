@@ -21,10 +21,10 @@ hl.config({
     rounding_power = 2,
 
     active_opacity = 1,
-    inactive_opacity = 0.90,
+    inactive_opacity = 0.80,
 
     dim_inactive = true,
-    dim_strength = 0.20,
+    dim_strength = 0.10,
     dim_special = 0.0,
 
     shadow = {
