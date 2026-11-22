@@ -9,6 +9,8 @@ Scope {
   id: root
 
   PanelWindow {
+    WlrLayershell.layer: WlrLayer.Top
+
     anchors { top: true; left: true; right: true; }
     margins { top: 5; left: 5; right: 5; }
 
@@ -16,7 +18,6 @@ Scope {
     color: "transparent"
     
     Default {
-        id: def
     }
   }
 }

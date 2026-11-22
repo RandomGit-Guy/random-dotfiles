@@ -9,7 +9,7 @@ Rectangle {
   anchors.fill: parent
   implicitHeight: 40
   radius: 10
-  color: "#242933"
+  color: "#1e242e"
 
   RowLayout {
     id: row
@@ -19,14 +19,7 @@ Rectangle {
     anchors.fill: parent
     spacing: 5
 
-    Workspaces {
-      Layout.fillWidth: false
-    }
-
-
-    Item {
-      Layout.fillWidth: true
-    }
+    Workspaces {}
   }
 
   Clock {
