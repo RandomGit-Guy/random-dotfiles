@@ -17,7 +17,6 @@ Scope {
     implicitHeight: 40
     color: "transparent"
     
-    Default {
-    }
+    Default {}
   }
 }

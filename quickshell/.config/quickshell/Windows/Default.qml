@@ -3,7 +3,7 @@ import Quickshell.Wayland
 import QtQuick
 import QtQuick.Layouts
 
-import "../Widgets"
+import qs.Widgets
 
 Rectangle {
   anchors.fill: parent
@@ -13,13 +13,16 @@ Rectangle {
 
   RowLayout {
     id: row
-
-    anchors.leftMargin: 16
-    anchors.rightMargin: 16
-    anchors.fill: parent
+    
+    anchors {
+      leftMargin: 16
+      rightMargin: 16
+      fill: parent
+    }
     spacing: 5
-
+    
     Workspaces {}
+    Item { Layout.fillWidth: true }
   }
 
   Clock {

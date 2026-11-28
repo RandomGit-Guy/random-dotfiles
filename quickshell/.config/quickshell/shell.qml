@@ -2,7 +2,7 @@ import Quickshell
 import Quickshell.Io
 import QtQuick
 
-import "Windows"
+import qs.Windows
 
 Scope {
   Bar {}

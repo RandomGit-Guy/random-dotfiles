@@ -1,8 +1,11 @@
 import QtQuick
 
-import "../Services"
+import qs.Services
+
 
 Text {
+  id: text
+
   text: Time.time
   color: "#eceff4"
   font {

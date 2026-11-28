@@ -5,6 +5,7 @@ local terminal = "kitty"
 local dmenu = "rofi -show drun"
 local browser = "librewolf"
 local fileManager = "kitty -e yazi"
+local sudoFileManager = "kitty -e sudo yazi"
 
 -- Keys
 local mod = "SUPER"
@@ -36,6 +37,7 @@ hl.bind(mod .. " + RETURN", hl.dsp.exec_cmd(terminal), { repeating = true })
 hl.bind(mod .. " + D", hl.dsp.exec_cmd(dmenu))
 hl.bind(mod .. " + B", hl.dsp.exec_cmd(browser))
 hl.bind(mod .. " + E", hl.dsp.exec_cmd(fileManager))
+hl.bind(mod .. " + SHIFT + E", hl.dsp.exec_cmd(sudoFileManager))
 hl.bind(mod .. " + A", hl.dsp.exec_cmd("swaync-client -t"))
 hl.bind(mod .. " + Q", hl.dsp.window.close(), { repeating = true })
 

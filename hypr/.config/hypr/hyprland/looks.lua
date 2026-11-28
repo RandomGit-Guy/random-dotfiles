@@ -43,7 +43,7 @@ hl.config({
       special = false,
       popups = true,
       popups_ignorealpha = 0.0,
-      size = 8,
+      size = 5,
       passes = 3,
       vibrancy = 0.1696,
       vibrancy_darkness = 0.0,

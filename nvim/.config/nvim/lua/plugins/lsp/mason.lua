@@ -40,6 +40,7 @@ return {
         "clangd",
         "cssls",
         -- "qmlls",
+        "marksman"
       },
     },
     config = function (_, opts)
