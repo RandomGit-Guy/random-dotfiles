@@ -1,6 +1,4 @@
-#
 # ~/.bashrc
-#
 
 # If not running interactively, don't do anything
 [[ $- != *i* ]] && return
@@ -39,6 +37,9 @@ alias rdk='cd /home/randomguy/random-dotfiles/kitty/.config/kitty'
 alias rdr='cd /home/randomguy/random-dotfiles/rofi/.config/rofi'
 alias rdw='cd /home/randomguy/random-dotfiles/waybar/.config/waybar'
 alias rdq='cd /home/randomguy/random-dotfiles/quickshell/.config/quickshell'
+alias rdbw='cd /home/randomguy/random-dotfiles/bspwm/.config/bspwm'
+alias rds='cd /home/randomguy/random-dotfiles/sxhkd/.config/sxhkd'
+alias rdx='cd /home/randomguy/random-dotfiles/xinitrc'
 alias rdb='cd /home/randomguy/random-dotfiles/bash'
 
 # Command

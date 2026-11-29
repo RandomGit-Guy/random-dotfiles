@@ -1,0 +1,9 @@
+#!/bin/bash
+
+source "./bspwm/autostart.sh"
+source "./bspwm/monitors.sh"
+source "./bspwm/looks.sh"
+source "./bspwm/misc.sh"
+source "./bspwm/input.sh"
+source "./bspwm/window-rules.sh"
+

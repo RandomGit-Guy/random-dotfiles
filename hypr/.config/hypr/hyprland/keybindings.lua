@@ -5,7 +5,6 @@ local terminal = "kitty"
 local dmenu = "rofi -show drun"
 local browser = "librewolf"
 local fileManager = "kitty -e yazi"
-local sudoFileManager = "kitty -e sudo yazi"
 
 -- Keys
 local mod = "SUPER"
@@ -21,24 +20,14 @@ hl.bind(mod .. " + R", hl.dsp.exec_cmd("~/.config/waybar/scripts/launch.sh"))
 hl.bind(mod .. " + SHIFT + F12", hl.dsp.exec_cmd('hyprshot -m output -n HDMI-A-1 --raw | satty --filename - --output-filename "$HOME/Pictures/Screenshots/$(date +%F).png"'))
 hl.bind(mod .. " + F12", hl.dsp.exec_cmd('hyprshot -m region --raw | satty --filename - --output-filename "$HOME/Pictures/Screenshots/$(date +%F).png"'))
 
--- Special-Workspace
-hl.bind("SUPER + X", function ()
-    if hl.get_workspace("special:minimized") then
-        hl.dispatch(hl.dsp.window.move({ workspace = hl.get_active_workspace(), window = "tag:minimized" }))
-        hl.dispatch(hl.dsp.window.clear_tags({ window = "tag:minimized" }))
-    else
-        hl.dispatch(hl.dsp.window.tag({ tag = "minimized", window = hl.get_active_window() }))
-        hl.dispatch(hl.dsp.window.move({ workspace = "special:minimized", follow = false }))
-    end
-end)
+-- Clipboard history
+-- hl.bind(mod .. " + C", hl.dsp.exec_cmd("cliphist list | rofi -dmenu -display-colums 2 -p 'Search Clipboard' | cliphist decode | wl-copy"))
 
 -- Window Management
 hl.bind(mod .. " + RETURN", hl.dsp.exec_cmd(terminal), { repeating = true })
 hl.bind(mod .. " + D", hl.dsp.exec_cmd(dmenu))
 hl.bind(mod .. " + B", hl.dsp.exec_cmd(browser))
 hl.bind(mod .. " + E", hl.dsp.exec_cmd(fileManager))
-hl.bind(mod .. " + SHIFT + E", hl.dsp.exec_cmd(sudoFileManager))
-hl.bind(mod .. " + A", hl.dsp.exec_cmd("swaync-client -t"))
 hl.bind(mod .. " + Q", hl.dsp.window.close(), { repeating = true })
 
 hl.bind(mod .. " + F", hl.dsp.window.fullscreen({ mode = "fullscreen", action = "toggle" }))

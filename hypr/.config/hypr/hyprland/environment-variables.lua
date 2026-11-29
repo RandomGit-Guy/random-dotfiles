@@ -5,7 +5,7 @@ hl.env("HYPRCURSOR_SIZE", "24")
 
 -- Hyprland general 
 hl.env("HYPRLAND_CONFIG", "/home/randomguy/.config/hyprland.lua/")
-hl.env("HYPRLAND_TRACE", "1") -- Debug Login
+hl.env("HYPRLAND_TRACE", "0") -- Debug Login
 hl.env("HYPRLAND_NO_RT", "0") -- No high CPU-Priorität
 hl.env("HYPRLAND_NO_SD_NOTIFY", "0") -- No systemd notifications
 

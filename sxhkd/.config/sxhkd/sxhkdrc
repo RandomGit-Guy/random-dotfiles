@@ -1,0 +1,49 @@
+ # System
+super + ctrl + q
+    bspc quit
+
+# Programs
+super + Return
+    kitty
+
+super + d
+    rofi -show drun
+
+super + b
+    librewolf
+
+super + e
+    kitty -e yazi
+
+# Window management
+super + q
+    bspc node -c
+
+super + {f,v}
+    bspc node -t {fullscreen,floating}
+
+super + {h,j,k,l}
+    bspc node -f {west,south,north,east}
+
+super + shift + {h,j,k,l}
+    bspc node -s {west,south,north,east}
+
+super + alt + {h,j,k,l}
+    bspc node -z {left -60 0,bottom 0 60,top 0 -60,right 60 0}
+
+# Workspace management
+super + {1,2,3,4,5}
+    bspc desktop -f '^{1,2,3,4,5}'
+
+super + shift + {1,2,3,4,5}
+    bspc node -d '^{1,2,3,4,5}'
+
+# Multimedia
+XF86AudioRaiseVolume
+    wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%+
+
+XF86AudioLowerVolume
+    wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-
+
+XF86AudioMute
+    wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle
